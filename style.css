@@ -255,7 +255,7 @@ footer{flex-wrap:wrap;gap:8px 20px}
 .job{border:0;padding:clamp(44px,7vw,108px) 0}
 .job .label{margin:clamp(32px,4vw,56px) 0 10px}
 .job h2{font-size:clamp(1.6rem,2.4vw,2.15rem)}
-.job .employer{margin-top:10px;max-width:38ch;font-size:1.11rem;font-weight:700;line-height:1.45}
+.job .employer{margin-top:10px;text-wrap:balance;font-size:1.11rem;font-weight:700;line-height:1.45}
 .job .lead{margin-top:15px}
 .description :is(h2,h3) a:hover{color:var(--blue)}
 [data-theme=dark] :is(.about-page,.contact-page,.experience-page) main{background:linear-gradient(110deg,#101a33,var(--base) 70%)}
